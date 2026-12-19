@@ -1,0 +1,17 @@
+# Git and CI files
+.git
+.github
+.gitignore
+
+# Dependencies and local builds
+node_modules
+dist
+build
+__pycache__
+*.pyc
+
+# Logs and environment files
+*.log
+npm-debug.log*
+.env
+.env.*

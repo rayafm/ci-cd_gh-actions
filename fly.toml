@@ -1,0 +1,12 @@
+# fly.toml app configuration file generated for ci-cd-gh-actions on 2026-12-19T10:06:52Z
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
+
+app = 'ci-cd-gh-actions'
+primary_region = 'sin'
+
+[build]
+[http_service]
+  internal_port = 8080
+  force_https = true
